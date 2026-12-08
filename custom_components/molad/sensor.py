@@ -85,6 +85,7 @@ class MoladSensor(BaseSensor):
             "am_or_pm": m.molad.am_or_pm,
             "chalakim": m.molad.chalakim,
             "friendly": m.molad.friendly,
+            "timestamp": m.molad.timestamp.isoformat(),
             "rosh_chodesh": m.rosh_chodesh.text,
             "rosh_chodesh_days": m.rosh_chodesh.days,
             "rosh_chodesh_dates": m.rosh_chodesh.gdays,
